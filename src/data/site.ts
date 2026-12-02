@@ -5,7 +5,7 @@ export const SITE = {
   tagline: 'Committed to human social welfare & progress.',
   phone: '+880 1310-188834',
   phoneHref: 'tel:+8801310188834',
-  email: 'info@wedevs.foundation',
+  email: 'info@ummahcare.foundation',
   facebook: 'https://www.facebook.com/foundation.wedevs'
 };
 
